@@ -1,6 +1,3 @@
-on property:persist.sys.parts.pen=*
-    exec /system/bin/xiaomi-pen ${persist.sys.parts.pen}
-
 on post-fs-data
     # for primary panel
     chown system system /sys/class/mi_display/disp-DSI-0/wp_info
