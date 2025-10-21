@@ -51,9 +51,6 @@ BOARD_USES_ALSA_AUDIO := true
 TARGET_PROVIDES_AUDIO_HAL := true
 TARGET_PROVIDES_LIBAGM := true
 TARGET_PROVIDES_LIBAR_PAL := true
-TARGET_USES_QCOM_MM_AUDIO := true
-
-$(call soong_config_set, android_hardware_audio, run_64bit, true)
 
 # Bootloader
 TARGET_NO_BOOTLOADER := true
